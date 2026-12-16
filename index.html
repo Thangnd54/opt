@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Опт аксессуаров СПб</title>
-<meta name="claude:search" content="Оптовый прайс аксессуаров для телефонов для магазинов в Санкт-Петербурге с фото товаров: чехлы с магнитным кольцом для iPhone, защитные стёкла, адаптеры, кабели и наушники. Покупатель выбирает модели и количество, видит цену малого или крупного заказа и копирует готовый заказ для отправки в Telegram. Похоже на интернет-витрину оптовика с корзиной.">
+<meta name="claude:search" content="Оптовый прайс аксессуаров для телефонов для магазинов в Санкт-Петербурге с фото товаров: чехлы с магнитным кольцом для iPhone, защитные стёкла, адаптеры, кабели и наушники. Покупатель выбирает модели и количество, видит цену малого или крупного заказа и копирует готовый заказ для отправки в MAX. Похоже на интернет-витрину оптовика с корзиной.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -35,7 +35,7 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
 </style>
 <nav>
   <b>ОПТ<span>·</span>СПб</b>
-  <div class="links"><a href="#price">Прайс</a><a href="#new">Новинки</a><a href="#terms">Условия</a><a href="#faq">Вопросы</a><a href="#share">Поделиться</a><a class="tg" href="https://t.me/+79216543844">Telegram</a></div>
+  <div class="links"><a href="#price">Прайс</a><a href="#new">Новинки</a><a href="#terms">Условия</a><a href="#faq">Вопросы</a><a href="#share">Поделиться</a><a class="tg" href="#cartbox">Заказ: MAX / Telegram</a></div>
 </nav>
 
 <style>
@@ -148,6 +148,7 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
 .cart .btn{width:100%;margin-top:10px}
 .small{font-size:13px;color:var(--mute);margin:10px 0 0}
 #msg{display:none}
+.lnk{border:0;background:none;color:var(--acc);font:inherit;font-weight:600;text-decoration:underline;padding:0;cursor:pointer;min-height:auto}
 .mk{background:var(--soft);border-radius:14px;padding:12px;margin-bottom:10px;font-size:14px}.mk label{display:block;font-weight:600}.mk input{width:100%;min-height:44px;font-size:16px;margin:6px 0;padding:0 10px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}.mk p{margin:0 0 4px}.mk b{color:var(--acc)}.mk small{color:var(--mute)}
 .ok{color:var(--acc);font-weight:600;font-size:14px;min-height:20px;margin:8px 0 0}
 @media(max-width:980px){.cart{position:static}}
@@ -163,11 +164,11 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
       <p class="goal" id="pay"></p>
       <div class="mk" id="mkbox" hidden><label for="mk">Ваша наценка в рознице, ×</label><input id="mk" type="number" min="1" max="10" step="0.1" value="2.5" inputmode="decimal"><p id="mkout"></p><small>Расчёт по вашей наценке — поменяйте под свои цены.</small></div>
       <div class="lines" id="lines"></div>
-      <button class="btn main" id="bot" type="button" hidden>Оформить в Telegram-боте</button>
-      <button class="btn" id="copy" type="button">Скопировать заказ</button>
-      <a class="btn" href="https://t.me/+79216543844">Открыть Telegram</a>
+      <p class="small" style="margin:6px 0 0"><b>Отправьте заказ удобным способом:</b></p>
+      <button class="btn main" id="copy" type="button">MAX: скопировать заказ</button>
+      <button class="btn main" id="bot" type="button" hidden>Telegram: оформить в боте</button>
       <p class="ok" id="ok"></p>
-      <p class="small">Бот спросит адрес и телефон и передаст заказ нам. Можно и вручную: скопируйте заказ и отправьте в Telegram +7 921 654-38-44.</p>
+      <p class="small"><b>MAX:</b> найдите нас по номеру <b>+7 921 654-38-44</b>, вставьте заказ и допишите адрес. <button class="lnk" id="maxnum" type="button">Скопировать номер</button><br><b>Telegram:</b> бот @SpbOrderBot откроется с вашим заказом и спросит адрес и телефон.</p>
       <button class="btn" id="clear" type="button">Очистить</button>
       <textarea id="msg" readonly aria-label="Текст заказа"></textarea>
     </aside>
@@ -222,7 +223,7 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
   <h2>Как заказать</h2>
   <div class="how">
     <div><b>1</b><p>Выберите серию iPhone и количество — сумма и уровень цен считаются сразу.</p></div>
-    <div><b>2</b><p>Нажмите «Оформить в Telegram-боте» или скопируйте заказ и отправьте нам в Telegram.</p></div>
+    <div><b>2</b><p>Отправьте заказ в MAX (+7 921 654-38-44) или в Telegram-бот @SpbOrderBot — как вам удобнее.</p></div>
     <div><b>3</b><p>Подтверждаем наличие и срок, привозим, оплата наличными при получении.</p></div>
   </div>
 </div></section>
@@ -246,7 +247,7 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
   <details><summary>Когда привезёте?</summary><p>Обычно за 1–3 дня: часть позиций везём под заказ. Точный срок пишем при подтверждении заказа.</p></details>
   <details><summary>Как оплатить?</summary><p>Наличными при получении, после проверки товара. Предоплаты нет.</p></details>
   <details><summary>Что если попался брак?</summary><p>Брак меняем. Напишите номер заказа и пришлите фото.</p></details>
-  <details><summary>Нужной модели нет в прайсе?</summary><p>Напишите модель в Telegram — проверим, можем ли привезти.</p></details>
+  <details><summary>Нужной модели нет в прайсе?</summary><p>Напишите модель в MAX или Telegram — проверим, можем ли привезти.</p></details>
 </div></section>
 
 <style>
@@ -259,12 +260,12 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
 @media(max-width:560px){#share .wrap{grid-template-columns:1fr}}
 </style>
 <section class="band" id="share"><div class="wrap">
-  <img id="pqr" src="img/qr-prais.png" data-for="https://claude.ai/artifact/8WrseNN2wwW78LRmiEjK69" alt="QR-код ссылки на этот прайс">
+  <img id="pqr" src="img/qr-prais.png" data-for="https://thangnd54.github.io/opt/" alt="QR-код ссылки на этот прайс">
   <div>
     <h2>Поделиться прайсом</h2>
-    <p>Отправьте ссылку коллеге или откройте прайс с телефона по QR-коду. Заказы также принимает бот @SpbOrderBot.</p>
-    <code id="purl">https://claude.ai/artifact/8WrseNN2wwW78LRmiEjK69</code>
-    <div class="row"><button class="btn main" id="pcopy" type="button">Скопировать ссылку</button><a class="btn" href="https://t.me/SpbOrderBot">Открыть бот</a></div>
+    <p>Отправьте ссылку коллеге или откройте прайс с телефона по QR-коду. Заказы принимаем в MAX (+7 921 654-38-44) и в Telegram-боте @SpbOrderBot.</p>
+    <code id="purl">https://thangnd54.github.io/opt/</code>
+    <div class="row"><button class="btn main" id="pcopy" type="button">Скопировать ссылку</button><button class="btn" id="pmax" type="button">Скопировать номер MAX</button><a class="btn" href="https://t.me/SpbOrderBot">Telegram-бот</a></div>
     <p class="ok" id="pok"></p>
   </div>
 </div></section>
@@ -275,7 +276,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </style>
 <footer><div class="wrap">
   <span>Оптовые цены на аксессуары для телефонов · Санкт-Петербург</span>
-  <span>Заказы: Telegram +7 921 654-38-44</span>
+  <span>Заказы: MAX +7 921 654-38-44 · Telegram @SpbOrderBot</span>
 </div></footer>
 
 <script>
@@ -389,7 +390,7 @@ function cart(){
 }
 $('copy').addEventListener('click',async()=>{
   const v=$('msg').value;if(!v){$('ok').textContent='Сначала добавьте позиции.';return}
-  try{await navigator.clipboard.writeText(v);$('ok').textContent='Заказ скопирован — вставьте его в Telegram.'}
+  try{await navigator.clipboard.writeText(v);$('ok').textContent='Заказ скопирован — вставьте его в чат MAX с номером +7 921 654-38-44.'}
   catch(e){const m=$('msg');m.style.display='block';m.style.width='100%';m.style.height='160px';m.select();$('ok').textContent='Выделите текст ниже и скопируйте вручную.'}
 });
 $('bot').addEventListener('click',()=>{
@@ -400,6 +401,9 @@ $('bot').addEventListener('click',()=>{
   const a=document.createElement('a');a.href=link;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
 });
 $('mk').addEventListener('input',cart);
+const copyNum=async(el)=>{const n='+79216543844';try{await navigator.clipboard.writeText(n);el.textContent='Номер скопирован: +7 921 654-38-44'}catch(e){el.textContent='Номер MAX: +7 921 654-38-44'}};
+$('maxnum').addEventListener('click',()=>copyNum($('ok')));
+$('pmax').addEventListener('click',()=>copyNum($('pok')));
 // На своём хостинге показываем адрес этой же страницы; QR оставляем, только если он ведёт сюда
 {const here=location.href.split('#')[0];if(/^https?:/.test(here)&&!/claude\.ai|frame|localhost/.test(location.host)){$('purl').textContent=here;if(!here.startsWith($('pqr').dataset.for))$('pqr').hidden=true}}
 $('pcopy').addEventListener('click',async()=>{const u=$('purl').textContent;try{await navigator.clipboard.writeText(u);$('pok').textContent='Ссылка скопирована.'}catch(e){const r=document.createRange();r.selectNodeContents($('purl'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('pok').textContent='Выделите ссылку и скопируйте вручную.'}});
