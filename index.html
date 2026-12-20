@@ -35,14 +35,14 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
 </style>
 <nav>
   <b>ОПТ<span>·</span>СПб</b>
-  <div class="links"><a href="#price">Прайс</a><a href="#new">Новинки</a><a href="#terms">Условия</a><a href="#faq">Вопросы</a><a href="#share">Поделиться</a><a class="tg" href="#cartbox">Заказ: MAX / Telegram</a></div>
+  <div class="links"><a href="#price">Прайс</a><a href="#new">iPhone 17</a><a href="#terms">Условия</a><a href="#faq">Вопросы</a><a href="#share">Поделиться</a><a class="tg" href="#cartbox">Заказ: MAX / Telegram</a></div>
 </nav>
 
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
 .hero h1{font-size:clamp(38px,6vw,64px)}
 .hero p{font-size:18px;color:var(--mute);max-width:34em}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;margin:24px 0}
 .facts div{border-top:3px solid var(--ink);padding-top:8px}
 .facts strong{display:block;font-family:"Sofia Sans Condensed",sans-serif;font-size:clamp(22px,3.4vw,38px);line-height:1;white-space:nowrap}
 .facts span{font-size:14px;color:var(--mute)}
@@ -58,16 +58,17 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
 <header class="band"><div class="wrap hero">
   <div>
     <h1>Аксессуары для iPhone оптом в СПб — от 115 ₽</h1>
-    <p>Чехлы с магнитным кольцом, защитные стёкла и зарядки Salaman для магазинов и сервисов. Смешивайте модели в одном заказе, платите при получении.</p>
+    <p>Чехлы с магнитным кольцом, защитные стёкла и зарядки Salaman для магазинов и сервисов. Смешивайте модели в одном заказе, минимум — 10 шт.</p>
     <div class="facts">
+      <div><strong>0 ₽</strong><span>предоплаты: оплата при получении</span></div>
       <div><strong>1–3 дня</strong><span>отгрузка по СПб</span></div>
       <div><strong>5000 ₽</strong><span>и цены ниже на весь заказ</span></div>
       <div><strong>10 000 ₽</strong><span>бесплатная доставка по СПб</span></div>
     </div>
-    <div class="cta"><a class="btn main" href="#price">Смотреть прайс</a><a class="btn" href="#new">Новинки iPhone 17</a></div>
+    <div class="cta"><a class="btn main" href="#price">Смотреть прайс</a><a class="btn" href="#new">iPhone 17 и Air</a></div>
   </div>
   <div class="art">
-    <figure class="ph a"><img src="img/glass.webp" alt="Защитное стекло Salaman в упаковке"><figcaption>Стёкла Salaman · 120–130 ₽</figcaption></figure>
+    <figure class="ph a"><img src="img/glass.webp" alt="Защитное стекло Salaman в упаковке"><figcaption>Стёкла Salaman · 115–125 ₽</figcaption></figure>
     <figure class="ph b"><img src="img/charger20.webp" alt="Сетевой адаптер Salaman Nano 20 Вт в упаковке"><figcaption>Адаптеры Salaman</figcaption></figure>
     <figure class="ph c"><img src="img/charger-cable.webp" alt="Адаптер и кабель Salaman"><figcaption>Кабели и зарядки</figcaption></figure>
     <figure class="ph d"><img src="img/sp3.webp" alt="Беспроводные наушники Salaman Nano в коробке"><figcaption>Наушники Salaman Nano</figcaption></figure>
@@ -119,12 +120,21 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
 .pp b{font-size:17px}.pp small{color:var(--mute);font-size:13px}
 .sh{grid-column:1/-1;font-size:12.5px;color:var(--mute)}
 .na{color:var(--mute);font-size:14px;padding:4px}
+.pp .pb,.it .pr .pb{font-size:13px;font-weight:600;color:var(--mute)}
+body.big .pp .ps,body.big .it .pr .ps{font-size:13px;font-weight:400;color:var(--mute);text-decoration:line-through}
+body.big .pp .pb,body.big .it .pr .pb{font-size:17px;font-weight:700;color:var(--acc)}
+.tierlg{margin:0 2px 8px}
+.again{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--soft);border-radius:16px;padding:12px 16px;margin-bottom:16px}
+.again span{font-weight:500}
+#plist{display:none}
 @media(max-width:620px){.mh{display:none}.mr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;padding:10px}.md{grid-column:1/-1}.cl{grid-template-columns:1fr;padding:2px}.cl .qty{height:40px}}
 </style>
 <section class="band" id="price"><div class="wrap">
   <div class="head">
-    <div><h2>Прайс и заказ</h2><p>Цены в рублях за штуку, действуют с 16 декабря 2026 г.</p></div>
+    <div><h2>Прайс и заказ</h2><p>Цены в рублях за штуку, действуют с <span id="pdate">16 декабря 2026 г.</span></p></div>
+    <button class="btn" id="print" type="button">Прайс в PDF / печать</button>
   </div>
+  <div class="again" id="again" hidden><span id="againt"></span><button class="btn main" id="againb" type="button">Повторить заказ</button></div>
   <div class="tools">
     <input id="q" type="search" placeholder="Поиск: например, 15 Pro Max" aria-label="Поиск по модели">
     <div class="tabs" id="tabs"></div>
@@ -140,17 +150,25 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
 .bar{height:12px;background:var(--soft);border-radius:999px;overflow:hidden;margin:10px 0 6px}
 .bar i{display:block;height:100%;background:var(--acc);width:0}
 .goal{font-size:14px;color:var(--mute);margin:0 0 12px}
-.lines{max-height:240px;overflow:auto;font-size:14px;border-block:1px solid var(--line);padding-block:8px;margin-bottom:10px}
+.lines{max-height:168px;overflow:auto;font-size:14px;border-block:1px solid var(--line);padding-block:8px;margin:12px 0 10px}
 .lines div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
 .tot{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .tot strong{font-family:"Sofia Sans Condensed",sans-serif;font-size:44px;line-height:1}
 .tier{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--acc);font-weight:600;font-size:14px}
 .cart .btn{width:100%;margin-top:10px}
-.small{font-size:13px;color:var(--mute);margin:10px 0 0}
+.small{font-size:13px;color:var(--mute);margin:10px 0 0}.small b{white-space:nowrap}
 #msg{display:none}
 .lnk{border:0;background:none;color:var(--acc);font:inherit;font-weight:600;text-decoration:underline;padding:0;cursor:pointer;min-height:auto}
-.mk{background:var(--soft);border-radius:14px;padding:12px;margin-bottom:10px;font-size:14px}.mk label{display:block;font-weight:600}.mk input{width:100%;min-height:44px;font-size:16px;margin:6px 0;padding:0 10px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}.mk p{margin:0 0 4px}.mk b{color:var(--acc)}.mk small{color:var(--mute)}
+.mk{background:var(--soft);border-radius:14px;padding:10px 12px;margin-bottom:10px;font-size:14px}.mk label{font-size:13px;color:var(--mute)}.mk input{width:84px;min-height:36px;font-size:16px;margin:0 0 0 8px;padding:0 8px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}.mk p{margin:0 0 6px}.mk b{color:var(--acc)}
 .ok{color:var(--acc);font-weight:600;font-size:14px;min-height:20px;margin:8px 0 0}
+.gar{list-style:none;margin:0 0 4px;padding:0;font-size:14px;display:flex;flex-wrap:wrap;gap:2px 14px}
+.gar li::before{content:"✓ ";color:var(--acc);font-weight:700}
+.xs{background:var(--soft);border-radius:14px;padding:12px;margin-bottom:10px;font-size:14px}
+.xs p{margin:0}
+.xsr{display:flex;align-items:center;gap:14px;margin-top:8px}
+.cart .xs .btn{min-height:44px;font-size:15px;width:auto;flex:1;margin:0;padding:0 12px}
+.xs .lnk{font-size:14px}
+@media(min-width:981px){.cart{max-height:calc(100vh - 32px);overflow-y:auto;overscroll-behavior:contain}}
 @media(max-width:980px){.cart{position:static}}
 </style>
     <aside class="cart" id="cartbox" aria-live="polite">
@@ -161,14 +179,15 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
       <p class="goal" id="goal">Добавьте позиции из прайса.</p>
       <div class="bar"><i id="fill2"></i></div>
       <p class="goal" id="ship">Доставка по СПб: бесплатно от 10 000 ₽.</p>
-      <p class="goal" id="pay"></p>
-      <div class="mk" id="mkbox" hidden><label for="mk">Ваша наценка в рознице, ×</label><input id="mk" type="number" min="1" max="10" step="0.1" value="2.5" inputmode="decimal"><p id="mkout"></p><small>Расчёт по вашей наценке — поменяйте под свои цены.</small></div>
-      <div class="lines" id="lines"></div>
+      <div class="xs" id="xs" hidden><p id="xst"></p><div class="xsr"><button class="btn" id="xsb" type="button"></button><button class="lnk" id="xsno" type="button">Не нужно</button></div></div>
+      <ul class="gar"><li>Без предоплаты</li><li>Проверка при курьере</li><li>Брак меняем</li></ul>
       <p class="small" style="margin:6px 0 0"><b>Отправьте заказ удобным способом:</b></p>
       <button class="btn main" id="copy" type="button">MAX: скопировать заказ</button>
       <button class="btn main" id="bot" type="button" hidden>Telegram: оформить в боте</button>
       <p class="ok" id="ok"></p>
       <p class="small"><b>MAX:</b> найдите нас по номеру <b>+7 921 654-38-44</b>, вставьте заказ и допишите адрес. <button class="lnk" id="maxnum" type="button">Скопировать номер</button><br><b>Telegram:</b> бот @SpbOrderBot откроется с вашим заказом и спросит адрес и телефон.</p>
+      <div class="lines" id="lines"></div>
+      <div class="mk" id="mkbox" hidden><p id="mkout"></p><label for="mk">Ваша наценка в рознице ×</label><input id="mk" type="number" min="1" max="10" step="0.1" value="2.5" inputmode="decimal"></div>
       <button class="btn" id="clear" type="button">Очистить</button>
       <textarea id="msg" readonly aria-label="Текст заказа"></textarea>
     </aside>
@@ -182,14 +201,14 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
 .nw div{background:var(--card);border-radius:18px;padding:16px;display:grid;gap:8px;align-content:start}
 .nw h3{font-size:28px}
 .nw p{margin:0;font-size:15px;display:flex;justify-content:space-between;gap:8px}
-.nw p span{color:var(--mute)}
+.nw p span{color:var(--mute)}.nw p .pp{color:var(--ink);white-space:nowrap}
 .nw button{min-height:44px;border-radius:999px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);font-weight:600;margin-top:6px}
 .nw button:hover{background:var(--ink);color:var(--bg)}
 @media(max-width:900px){.nw{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="band" id="new"><div class="wrap">
-  <h2>Новинки: чехлы и стёкла на iPhone 17 и Air</h2>
-  <p class="lead">Новые модели — то, что покупатели спрашивают в первую очередь. Добавьте по 5 чехлов и 5 стёкол на модель одной кнопкой, количество поменяете в прайсе. Цены указаны так: малый заказ / заказ от 5000 ₽.</p>
+  <h2>Чехлы и стёкла на iPhone 17 и Air</h2>
+  <p class="lead">Модели 2025 года: iPhone 17, 17 Pro, 17 Pro Max и Air. Добавьте по 5 чехлов и 5 стёкол на модель одной кнопкой, количество поменяете в прайсе. Цены: малый заказ / заказ от 5000 ₽.</p>
   <div class="nw" id="nw"></div>
   <p class="ok" id="nwok" style="margin-top:12px"></p>
 </div></section>
@@ -204,7 +223,7 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
 @media(max-width:460px){.steps{grid-template-columns:1fr}}
 </style>
 <section class="band" id="terms"><div class="wrap steps">
-  <div><h3>От 10 шт.</h3><p>Минимальный заказ — 10 шт., модели и товары можно смешивать. Цены — из колонки «малый заказ».</p></div>
+  <div><h3>От 10 шт.</h3><p>Минимальный заказ — 10 шт., модели и товары можно смешивать. Удобно для пробной партии.</p></div>
   <div><h3>Крупный заказ</h3><p>Когда сумма по ценам малого заказа от 5000 ₽, весь заказ считается по ценам крупного. Доставка в эту сумму не входит.</p></div>
   <div><h3>Доставка по СПб</h3><p>От 10 000 ₽ — бесплатно. Для меньших заказов стоимость зависит от адреса и объёма — назовём при подтверждении.</p></div>
   <div><h3>Сроки и брак</h3><p>Отгрузка обычно 1–3 дня: часть позиций привозим под заказ. Брак меняем.</p></div>
@@ -243,12 +262,14 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
 <section class="band" id="faq"><div class="wrap">
   <h2>Частые вопросы</h2>
   <details><summary>Какой минимальный заказ?</summary><p>10 шт., модели и товары можно смешивать. Когда сумма по ценам малого заказа от 5000 ₽, весь заказ считается по ценам крупного.</p></details>
+  <details><summary>Можно сначала взять немного на пробу?</summary><p>Да. Минимальный заказ — 10 шт., модели и товары можно смешивать, например 5 чехлов и 5 стёкол на одну модель. Оплата при получении, после проверки товара.</p></details>
   <details><summary>Сколько стоит доставка?</summary><p>По Санкт-Петербургу от 10 000 ₽ — бесплатно. Для меньших заказов стоимость зависит от адреса и объёма — назовём при подтверждении.</p></details>
   <details><summary>Когда привезёте?</summary><p>Обычно за 1–3 дня: часть позиций везём под заказ. Точный срок пишем при подтверждении заказа.</p></details>
   <details><summary>Как оплатить?</summary><p>Наличными при получении, после проверки товара. Предоплаты нет.</p></details>
   <details><summary>Что если попался брак?</summary><p>Брак меняем. Напишите номер заказа и пришлите фото.</p></details>
-  <details><summary>Как сохранить прайс на телефон?</summary><p>Откройте страницу в браузере телефона, нажмите меню (⋮ или «Поделиться») и выберите «Добавить на главный экран». Прайс появится как значок приложения. Короткая ссылка для заметок: clck.ru/3Xk3GG.</p></details>
-  <details><summary>Нужной модели нет в прайсе?</summary><p>Напишите модель в MAX или Telegram — проверим, можем ли привезти.</p></details>
+  <details><summary>Как сохранить прайс на телефон?</summary><p>Откройте страницу в браузере телефона, нажмите меню (⋮ или «Поделиться») и выберите «Добавить на главный экран». Прайс появится как значок приложения. Короткая ссылка для заметок: clck.ru/3Xk3GG. Для печати или PDF нажмите «Прайс в PDF / печать» над прайсом.</p></details>
+  <details><summary>Как повторить прошлый заказ?</summary><p>Откройте прайс на том же телефоне или компьютере, с которого отправляли заказ: над прайсом появится кнопка «Повторить заказ». Количество можно поменять перед отправкой, цены — по текущему прайсу.</p></details>
+  <details><summary>Нужной модели нет в прайсе?</summary><p>Например, iPhone 18 Pro или 18 Pro Max. Напишите модель в MAX или Telegram — проверим, можем ли привезти.</p></details>
 </div></section>
 
 <style>
@@ -271,6 +292,24 @@ nav .tg{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px;f
     <p class="ok" id="pok"></p>
   </div>
 </div></section>
+
+<style>
+@media print{
+@page{size:A4;margin:12mm}
+body>*:not(#plist){display:none!important}
+body{background:#fff;color:#000}
+#plist{display:block!important;color:#000;font:10pt/1.35 Arial,Helvetica,sans-serif}
+#plist h1{font:700 16pt Arial,Helvetica,sans-serif;margin:0 0 2mm}
+#plist p{margin:0 0 1.5mm}
+#plist table{width:100%;border-collapse:collapse;margin:3mm 0 4mm}
+#plist th,#plist td{border:.3mm solid #999;padding:.8mm 2mm;text-align:left;vertical-align:top}
+#plist th{background:#eee;white-space:nowrap}
+#plist table.o{break-inside:avoid}
+#plist td.r{text-align:right;white-space:nowrap}
+#plist tr{break-inside:avoid}
+}
+</style>
+<section id="plist"></section>
 
 <style>
 footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
@@ -302,7 +341,8 @@ gl.forEach((g,i)=>P.push({n:31+i,c:'glass',t:'Защитное стекло Sala
 [57,'pb','Внешний аккумулятор, 20 000 мА·ч','',1150,1100],
 [58,'pb','Внешний аккумулятор, 10 000 мА·ч','',900,860]].forEach(a=>P.push({n:a[0],c:a[1],t:a[2],k:a[3],s:a[4],b:a[5]}));
 
-const GOAL=5000,FREE=10000,KEY='opt-spb-cart-v1';
+const GOAL=5000,FREE=10000,KEY='opt-spb-cart-v1',LAST='opt-spb-last-v1';
+let XS={},XSoff='';
 const BOT='SpbOrderBot';
 let Q={};try{Q=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){Q={}}
 let cat='all',term='',ser='all';
@@ -327,19 +367,19 @@ function cell(n,kind,model){
   if(!n)return `<div class="na">${kind==='c'?'Чехла':'Стекла'} нет в прайсе</div>`;
   const p=byN(n);
   const mates=kind==='g'?MODELS.filter(m=>m[2]===n&&m[0]!==model).map(m=>m[0]):[];
-  return `<div class="cl${Q[n]?' on':''}"><span><span class="lb">${kind==='c'?'Чехол':'Стекло'} №${n}</span><br><span class="pp"><b>${p.s} ₽</b> <small>/ ${p.b} ₽</small></span></span>${qtyBox(n)}${mates.length?`<span class="sh">Это же стекло подходит: ${mates.join(', ')}</span>`:''}</div>`;
+  return `<div class="cl${Q[n]?' on':''}"><span><span class="lb">${kind==='c'?'Чехол':'Стекло'} №${n}</span><br><span class="pp"><b class="ps">${p.s} ₽</b> <small>/</small> <b class="pb">${p.b} ₽</b></span></span>${qtyBox(n)}${mates.length?`<span class="sh">Это же стекло подходит: ${mates.join(', ')}</span>`:''}</div>`;
 }
 function matrix(){
   const rx=SER.find(s=>s[0]===ser)[2];
   const rows=MODELS.filter(([m])=>(!rx||rx.test(m))&&(!term||('iphone '+m).toLowerCase().includes(term)||m.toLowerCase().includes(term)));
   if(!rows.length)return '';
-  return `<div class="grp">Чехлы и стёкла для iPhone</div><div class="mh"><span>Модель</span><span>${ICON.case} Чехол с MagSafe-кольцом</span><span><img src="img/glass.webp" alt=""> Стекло Salaman без рамки</span></div>`+
+  return `<div class="grp">Чехлы и стёкла для iPhone</div><p class="lb tierlg">Две цены: малый заказ / заказ от 5000 ₽. Цена, которая действует для вашего заказа, выделена.</p><div class="mh"><span>Модель</span><span>${ICON.case} Чехол с MagSafe-кольцом</span><span><img src="img/glass.webp" alt=""> Стекло Salaman без рамки</span></div>`+
     rows.map(([m,c,g])=>`<div class="mr"><b class="md">iPhone ${m}</b>${cell(c,'c',m)}${cell(g,'g',m)}</div>`).join('')+
-    `<p class="lb" style="margin:4px 2px 0">Цена: малый заказ / заказ от 5000 ₽.</p>`;
+'';
 }
 function row(p){
   const q=Q[p.n]||0;
-  const pr=p.s?`<b>${p.s} ₽</b><small>от 5000 ₽: ${p.b} ₽</small>`:`<b>По запросу</b><small>уточним цену</small>`;
+  const pr=p.s?`<b class="ps">${p.s} ₽</b><small>от 5000 ₽: <b class="pb">${p.b} ₽</b></small>`:`<b>По запросу</b><small>уточним цену</small>`;
   return `<div class="it${q?' on':''}"><span class="ic">${PH[p.n]?`<img src="img/${PH[p.n]}.webp" alt="" loading="lazy">`:p.c==='glass'?'<img src="img/glass.webp" alt="" loading="lazy">':ICON[p.c]}<span class="n">№${p.n}</span></span><span class="nm">${p.t}${p.k?`<span class="sku">${p.k}</span>`:''}</span><span class="pr">${pr}</span><div class="qty"><button type="button" data-d="-1" data-n="${p.n}" aria-label="Меньше">−</button><input inputmode="numeric" value="${q}" data-n="${p.n}" aria-label="Количество, №${p.n}"><button type="button" data-d="1" data-n="${p.n}" aria-label="Больше">+</button></div></div>`;
 }
 function draw(){
@@ -364,16 +404,17 @@ function cart(){
   const priced=sel.filter(p=>p.s),req=sel.filter(p=>!p.s);
   const small=priced.reduce((a,p)=>a+p.s*Q[p.n],0);
   const big=small>=GOAL;
+  document.body.classList.toggle('big',big);
+  const bigAll=priced.reduce((a,p)=>a+p.b*Q[p.n],0);
   const total=priced.reduce((a,p)=>a+(big?p.b:p.s)*Q[p.n],0);
   const cnt=sel.reduce((a,p)=>a+Q[p.n],0);
   $('cnt').textContent=cnt+' шт.';$('sum').textContent=rub(total);
   $('tier').textContent=big?'Крупный заказ':'Малый заказ';
   $('fill').style.width=Math.min(100,small/GOAL*100)+'%';
-  $('goal').textContent=!sel.length?'Добавьте позиции из прайса. Минимум — 10 шт.':cnt<10?`Минимальный заказ — 10 шт., добавьте ещё ${10-cnt}.`:big?`Цены крупного заказа применены. Экономия ${rub(small-total)}.`:`До цен крупного заказа: ещё ${rub(GOAL-small)}.`;
+  $('goal').textContent=!sel.length?'Добавьте позиции из прайса. Минимум — 10 шт.':cnt<10?`Минимальный заказ — 10 шт., добавьте ещё ${10-cnt}.`:big?`Цены крупного заказа применены. Экономия ${rub(small-total)}.`:`До цен крупного заказа: ещё ${rub(GOAL-small)}.`+(small>bigAll?` Тогда уже выбранное станет дешевле на ${rub(small-bigAll)}.`:'');
   const free=total>=FREE;
   $('fill2').style.width=Math.min(100,total/FREE*100)+'%';
   $('ship').textContent=!sel.length?'Доставка по СПб: бесплатно от 10 000 ₽.':free?'Доставка по СПб: бесплатно.':`Доставка: рассчитаем при подтверждении. До бесплатной — ещё ${rub(FREE-total)}.`;
-  $('pay').textContent=priced.length?'Оплата наличными при получении.':'';
   $('bot').hidden=!BOT;
   $('mkbox').hidden=!priced.length;
   const k=Math.min(10,Math.max(1,parseFloat(String($('mk').value).replace(',','.'))||1));
@@ -381,6 +422,14 @@ function cart(){
   $('sb').hidden=!cnt;$('sbt').textContent=`${cnt} шт. · ${rub(total)}`;
   const L=priced.map(p=>`<div><span>№${p.n} × ${Q[p.n]}</span><span>${rub((big?p.b:p.s)*Q[p.n])}</span></div>`).concat(req.map(p=>`<div><span>№${p.n} × ${Q[p.n]}</span><span>по запросу</span></div>`));
   $('lines').innerHTML=L.join('')||'<div><span>Пока пусто</span></div>';
+  XS={};const xsm=[];
+  for(const [m,c,g] of MODELS)if(c&&g&&Q[c]&&!Q[g]){XS[g]=Math.min(9999,(XS[g]||0)+Q[c]);xsm.push(m)}
+  const xsk=Object.keys(XS).sort().join(',');
+  $('xs').hidden=!xsk||xsk===XSoff;
+  if(xsk){const add=Object.values(XS).reduce((a,v)=>a+v,0);
+    $('xst').textContent=`К чехлам на iPhone ${xsm.slice(0,4).join(', ')}${xsm.length>4?` и ещё ${xsm.length-4} мод.`:''} в заказе нет стекла. Добавить столько же?`;
+    $('xsb').textContent=`Добавить стёкла (+${add} шт.)`}
+  again();
   const t=['Здравствуйте! Оптовый заказ:'];
   priced.forEach(p=>t.push(`№${p.n} ${p.t} — ${Q[p.n]} шт. × ${big?p.b:p.s} ₽ = ${(big?p.b:p.s)*Q[p.n]} ₽`));
   if(priced.length)t.push(`Итого: ${total} ₽ (${big?'цены крупного заказа':'цены малого заказа'})`);
@@ -392,17 +441,43 @@ function cart(){
 }
 $('copy').addEventListener('click',async()=>{
   const v=$('msg').value;if(!v){$('ok').textContent='Сначала добавьте позиции.';return}
+  remember();
   try{await navigator.clipboard.writeText(v);$('ok').textContent='Заказ скопирован — вставьте его в чат MAX с номером +7 921 654-38-44.'}
   catch(e){const m=$('msg');m.style.display='block';m.style.width='100%';m.style.height='160px';m.select();$('ok').textContent='Выделите текст ниже и скопируйте вручную.'}
 });
 $('bot').addEventListener('click',()=>{
   const sel=P.filter(p=>Q[p.n]);if(!sel.length){$('ok').textContent='Сначала добавьте позиции.';return}
+  remember();
   let link='https://t.me/'+BOT;
   if(sel.length<=24&&sel.every(p=>Q[p.n]<=255)){let s='';sel.forEach(p=>{s+=String.fromCharCode(p.n,Q[p.n])});link+='?start='+btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');$('ok').textContent='Открываем бот — нажмите «Start» / «Запустить».'}
   else{navigator.clipboard?.writeText($('msg').value).catch(()=>{});$('ok').textContent='Позиций много — заказ скопирован, вставьте его в чат с ботом.'}
   const a=document.createElement('a');a.href=link;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
 });
 $('mk').addEventListener('input',cart);
+$('xsb').addEventListener('click',()=>{const add={...XS};let n=0;for(const g in add){set(+g,add[g]);n+=add[g]}$('ok').textContent=`Добавлено стёкол: ${n} шт.`});
+$('xsno').addEventListener('click',()=>{XSoff=Object.keys(XS).sort().join(',');$('xs').hidden=true});
+function remember(){try{localStorage.setItem(LAST,JSON.stringify({d:Date.now(),q:Q}))}catch(e){}}
+function again(){
+  let L=null;try{L=JSON.parse(localStorage.getItem(LAST)||'null')}catch(e){}
+  const q={};
+  if(L&&L.q&&typeof L.q==='object')for(const k in L.q){const n=+k,v=parseInt(L.q[k]);if(byN(n)&&v>0)q[n]=Math.min(9999,v)}
+  const ks=Object.keys(q),cnt=ks.reduce((a,k)=>a+q[k],0),show=cnt>0&&!Object.keys(Q).length;
+  $('again').hidden=!show;
+  if(show){const d=new Date(+L.d);const ds=+L.d&&!isNaN(d)?' от '+d.toLocaleDateString('ru-RU',{day:'numeric',month:'long'}):'';
+    $('againt').textContent=`Ваш прошлый заказ${ds}: ${ks.length} поз., ${cnt} шт. Цены — по текущему прайсу.`}
+  return q;
+}
+$('againb').addEventListener('click',()=>{const q=again();if(!Object.keys(q).length)return;Q=q;save();draw();cart();$('ok').textContent='Прошлый заказ добавлен — проверьте количество.';$('cartbox').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})});
+$('print').addEventListener('click',()=>{try{window.print()}catch(e){}});
+{const pr=p=>p?`№${p.n} · ${p.s} / ${p.b} ₽`:'—';
+ const rows=MODELS.map(([m,c,g])=>`<tr><td>iPhone ${m}</td><td>${pr(byN(c))}</td><td>${pr(byN(g))}</td></tr>`).join('');
+ const oth=P.filter(p=>p.c!=='case'&&p.c!=='glass').map(p=>`<tr><td>№${p.n}</td><td>${p.t}${p.k?' · '+p.k:''}</td><td class="r">${p.s} ₽</td><td class="r">${p.b} ₽</td></tr>`).join('');
+ $('plist').innerHTML=`<h1>Аксессуары для iPhone оптом · Санкт-Петербург</h1>
+<p>Цены в рублях за штуку, действуют с ${$('pdate').textContent} Две цены: малый заказ / заказ от 5000 ₽. Если сумма по ценам малого заказа от 5000 ₽, весь заказ считается по второй цене.</p>
+<p>Минимальный заказ — 10 шт., модели и товары можно смешивать. Доставка по СПб от 10 000 ₽ бесплатно. Оплата наличными при получении, без предоплаты. Брак меняем.</p>
+<p><b>Заказ:</b> MAX +7 921 654-38-44 · Telegram @SpbOrderBot · прайс онлайн: clck.ru/3Xk3GG</p>
+<table><thead><tr><th>Модель</th><th>Чехол с MagSafe-кольцом</th><th>Стекло Salaman без рамки</th></tr></thead><tbody>${rows}</tbody></table>
+<table class="o"><thead><tr><th>№</th><th>Товар</th><th>Малый заказ</th><th>От 5000 ₽</th></tr></thead><tbody>${oth}</tbody></table>`}
 const copyNum=async(el)=>{const n='+79216543844';try{await navigator.clipboard.writeText(n);el.textContent='Номер скопирован: +7 921 654-38-44'}catch(e){el.textContent='Номер MAX: +7 921 654-38-44'}};
 $('maxnum').addEventListener('click',()=>copyNum($('ok')));
 $('pmax').addEventListener('click',()=>copyNum($('pok')));
@@ -412,7 +487,7 @@ $('pcopy').addEventListener('click',async()=>{const u=$('purl').textContent;try{
 for(const a of document.querySelectorAll('[data-go]'))a.addEventListener('click',()=>{cat=a.dataset.go;ser='all';for(const x of $('tabs').children)x.setAttribute('aria-pressed',x.dataset.c===cat);for(const x of $('ser').children)x.setAttribute('aria-pressed',x.dataset.s==='all');draw()});
 $('clear').addEventListener('click',()=>{Q={};save();draw();cart();$('ok').textContent=''});
 const NW=[['iPhone 17',27,35,'16 Pro / 17'],['iPhone 17 Pro',28,32,''],['iPhone 17 Pro Max',30,31,''],['iPhone Air',29,33,'']];
-$('nw').innerHTML=NW.map(([m,c,g,note],i)=>{const C=P.find(p=>p.n===c),G=P.find(p=>p.n===g);return `<div><h3>${m}</h3><p>Чехол №${c}<span>${C.s} ₽ / ${C.b} ₽</span></p><p>Стекло №${g}${note?' ('+note+')':''}<span>${G.s} ₽ / ${G.b} ₽</span></p><button type="button" data-i="${i}">+5 чехлов и +5 стёкол</button></div>`}).join('');
+$('nw').innerHTML=NW.map(([m,c,g,note],i)=>{const C=P.find(p=>p.n===c),G=P.find(p=>p.n===g);return `<div><h3>${m}</h3><p>Чехол №${c}<span class="pp"><b class="ps">${C.s} ₽</b> / <b class="pb">${C.b} ₽</b></span></p><p>Стекло №${g}${note?' ('+note+')':''}<span class="pp"><b class="ps">${G.s} ₽</b> / <b class="pb">${G.b} ₽</b></span></p><button type="button" data-i="${i}">+5 чехлов и +5 стёкол</button></div>`}).join('');
 $('nw').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const [m,c,g]=NW[+b.dataset.i];Q[c]=(Q[c]||0)+5;Q[g]=(Q[g]||0)+5;save();draw();cart();$('nwok').textContent=`${m}: добавлено 5 чехлов и 5 стёкол — смотрите «Ваш заказ».`});
 draw();cart();
 }
